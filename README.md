@@ -37,12 +37,21 @@ To create the solid model from given drawing and section the solid model
  
  ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
 
+9.Click finish sketch and press revolve option and revolve the part.   
+
+10.Finally chamfer the lower end of the glass, so that the object is obtained as follows.
+
+11.Now open the new file and select drawing file and sketch the dimensions.
+
 ## INPUT:
 
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+## SKETCH:
+<img width="922" height="766" alt="Screenshot 2026-12-04 084115" src="https://github.com/user-attachments/assets/518794fb-2bd5-45cc-9beb-e8b16cfb03f7" />
 
 ## OUTPUT:
 
+<img width="1106" height="785" alt="Screenshot 2026-12-04 084500" src="https://github.com/user-attachments/assets/8da6986c-f417-48b7-a3ed-82b9d5a55086" />
 
 ## RESULT:
 Thus, the cut section for solid model is created.
